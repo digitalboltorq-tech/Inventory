@@ -1,0 +1,7 @@
+{
+  "name": "OmniStock Industrial Inventory",
+  "description": "A high-performance inventory management system for industrial parts, featuring smart insights, real-time transaction tracking, and visual analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
